@@ -4,7 +4,7 @@ Um ecossistema robusto em Python para **análise técnica, correção automatiza
 
 [![Python Version](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Gemini AI](https://img.shields.io/badge/AI-Gemini%202.0-orange.svg)](https://aistudio.google.com/app/apikey)
+[![Gemini AI](https://img.shields.io/badge/AI-Gemini%202.5-orange.svg)](https://aistudio.google.com/app/apikey)
 
 ---
 
